@@ -26,7 +26,7 @@ The skin will be searched at this address : _http://myminecraftskinsserver.ddns.
 
 Skins file must be in a "skins" folder on the root folder of your website, containing players skins without the ".png" extension. 
 
-The cape is retrieved the same way : _http://myminecraftskinsserver.ddns.net/capes/Example _
+The cape is retrieved the same way : _http://myminecraftskinsserver.ddns.net/capes/Example_
 
 I think you understood, but, here's how your server folders should look like : 
 
