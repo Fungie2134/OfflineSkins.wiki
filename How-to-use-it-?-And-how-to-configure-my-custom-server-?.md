@@ -3,13 +3,13 @@ Using it is easy, just put it in the **mods** folder of the client, with forge i
 There is a config file to set the server's adress, named **offlineskins.cfg** in the **config** folder.
 It looks like that, and must be modified with minecraft closed.
 
-# Configuration file
+`# Configuration file`
 
-client {
-     # [default: https://crafatar.com]
-     S:CustomProvider=http://servers1234.ddns.net
-     B:useCustomProvider=true
-}
+`client {`
+     `# [default: https://crafatar.com]`
+     `S:CustomProvider=http://servers1234.ddns.net`
+     `B:useCustomProvider=true`
+`}`
 
 The default server is crafatar.com, which lead us to the default skins for the player, not what is wanted if you're here. So replace this address with your own (http and https support), example : 
 
