@@ -29,15 +29,15 @@ Skins file must be in a "skins" folder on the root folder of your website, conta
 The cape is retrieved the same way : _http://example.com/capes/Example_
 
 I think you understood, but, here's how your server folders should look like : 
-
 ("/" here is the root folder of your website)
-_/skins/(put skins here)_
-_/capes/(put capes here)_
+
+- /skins/(put skins here)
+- /capes/(put capes here)
 
 Something like that is possible : 
 
-_/server/skins/(put skins here)_
-_/server/capes/(put capes here)_
+- /server/skins/(put skins here)
+- /server/capes/(put capes here)
 
 In this case the used address would be _http://example.com/server_
 
