@@ -7,20 +7,20 @@ It looks like that, and must be modified with minecraft closed.
     
     client {
         # [default: https://crafatar.com]
-        S:CustomProvider=http://servers1234.ddns.net
+        S:CustomProvider=https://crafatar.com
         B:useCrafatar=true
         B:useCustomProvider=true
     }
 
 The default server is crafatar.com, which lead us to the default skins for the player, not what is wanted if you're here. So replace this address with your own (http and https support), example : 
 
-`# Configuration file`
-
-`client {`
-    `# [default: https://crafatar.com]`
-    `S:CustomProvider=http://example.com`
-    `B:useCustomProvider=true`
-`}`
+    # Configuration file
+    
+    client {
+        # [default: https://crafatar.com]
+        S:CustomProvider=http://example.com
+        B:useCustomProvider=true
+    }
 
 Considering the username "Example".
 The skin will be searched at this address : _http://example.com/skins/Example_
