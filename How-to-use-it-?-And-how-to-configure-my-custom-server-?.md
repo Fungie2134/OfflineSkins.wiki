@@ -17,16 +17,16 @@ The default server is crafatar.com, which lead us to the default skins for the p
 
 `client {`
     `# [default: https://crafatar.com]`
-    `S:CustomProvider=http://myminecraftskinsserver.ddns.net`
+    `S:CustomProvider=http://example.com`
     `B:useCustomProvider=true`
 `}`
 
 Considering the username "Example".
-The skin will be searched at this address : _http://myminecraftskinsserver.ddns.net/skins/Example_
+The skin will be searched at this address : _http://example.com/skins/Example_
 
 Skins file must be in a "skins" folder on the root folder of your website, containing players skins without the ".png" extension. 
 
-The cape is retrieved the same way : _http://myminecraftskinsserver.ddns.net/capes/Example_
+The cape is retrieved the same way : _http://example.com/capes/Example_
 
 I think you understood, but, here's how your server folders should look like : 
 
@@ -39,6 +39,6 @@ Something like that is possible :
 _/server/skins/(put skins here)_
 _/server/capes/(put capes here)_
 
-In this case the used address would be _http://myminecraftskinsserver.ddns.net/server_
+In this case the used address would be _http://example.com/server_
 
 **_Hope you enjoy this fork !_**
